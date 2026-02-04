@@ -1,0 +1,14 @@
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\bin\Debug\net9.0\carlos classes.exe
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\bin\Debug\net9.0\carlos classes.deps.json
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\bin\Debug\net9.0\carlos classes.runtimeconfig.json
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\bin\Debug\net9.0\carlos classes.dll
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\bin\Debug\net9.0\carlos classes.pdb
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\obj\Debug\net9.0\carlos classes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\obj\Debug\net9.0\carlos classes.AssemblyInfoInputs.cache
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\obj\Debug\net9.0\carlos classes.AssemblyInfo.cs
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\obj\Debug\net9.0\carlos classes.csproj.CoreCompileInputs.cache
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\obj\Debug\net9.0\carlos classes.dll
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\obj\Debug\net9.0\refint\carlos classes.dll
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\obj\Debug\net9.0\carlos classes.pdb
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\obj\Debug\net9.0\carlos classes.genruntimeconfig.cache
+C:\Users\tarde.cetafest\Downloads\esteira de qualidade\carlos classes\carlos classes\obj\Debug\net9.0\ref\carlos classes.dll
